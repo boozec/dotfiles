@@ -24,8 +24,8 @@ require('packer').startup(function(use)
     -- use 'togglebyte/togglerust'       -- Rust debugging tools
     -- use 'chriskempson/base16-vim'     -- Base16 color schemes
     use 'NLKNguyen/papercolor-theme'  -- PaperColor theme
-    -- use 'projekt0n/github-nvim-theme'
-	use 'Shatur/neovim-ayu'
+    --use 'projekt0n/github-nvim-theme'
+    use 'Shatur/neovim-ayu'
     use 'nvim-telescope/telescope.nvim' -- Fuzzy finder
     use 'neovim/nvim-lspconfig'       -- LSP configuration for multiple languages
     use 'hrsh7th/nvim-cmp'            -- Autocompletion engine
@@ -171,7 +171,7 @@ vim.opt.cursorline = true
 
 -- **Highlight settings**
 -- Set custom highlights for various UI components
--- vim.cmd('colorscheme github_dark_default')
+--vim.cmd('colorscheme PaperColor')
 vim.cmd('colorscheme ayu')
 vim.cmd [[
     highlight Normal guibg=NONE
@@ -206,7 +206,8 @@ vim.api.nvim_set_keymap('n', ']t', ':tabn<CR>', { noremap = true, silent = true 
 vim.api.nvim_set_keymap('n', '[t', ':tabp<CR>', { noremap = true, silent = true }) -- Move to the previous tab
 
 vim.api.nvim_set_keymap('n', '<leader>o', ':only<CR>', { noremap = true })  -- Close all other windows
-vim.api.nvim_set_keymap('n', '<A-t>', ':NvimTreeToggle<CR>', { noremap = true })  -- Toggle NvimTree file explorer
+vim.api.nvim_set_keymap('n', '<A-t>', ':NvimTreeFocus<CR>', { noremap = true })  -- Focus NvimTree file explorer
+vim.api.nvim_set_keymap('n', '<A-s-t>', ':NvimTreeToggle<CR>', { noremap = true })  -- Toggle NvimTree file explorer
 vim.api.nvim_set_keymap('n', '<leader>pa', ':set paste<CR>', { noremap = true })  -- Enable paste mode
 vim.api.nvim_set_keymap('n', '<leader>npa', ':set nopaste<CR>', { noremap = true })  -- Disable paste mode
 vim.api.nvim_set_keymap('n', '<leader>cr', ':Cargo run<CR>', { noremap = true })  -- Run `cargo run` for Rust projects
@@ -223,10 +224,11 @@ vim.api.nvim_create_user_command('Dh', 'DiffviewFileHistory', {})
 
 
 -- Plugin configuration
-require('nvim-tree').setup { actions = { open_file = { quit_on_open = true } } }
+require('nvim-tree').setup {}
+-- require('nvim-tree.api').tree.open()
 require('todo-comments').setup {}
 require('crates').setup {}
-require('nvim-treesitter.configs').setup { highlight = { enable = true } }
+-- require('nvim-treesitter.configs').setup { highlight = { enable = true } }
 require('lsp-colors').setup {}
 require('Comment').setup()
 -- require("ibl").setup { indent = {char = "¦"} }

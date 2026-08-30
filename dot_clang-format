@@ -1,10 +1,11 @@
 ---
-AlwaysBreakAfterReturnType: All
+# AlwaysBreakAfterReturnType: All
 BasedOnStyle: Google
 IndentWidth: 4
 IndentAccessModifiers: false
 AccessModifierOffset: -4
 Standard: Cpp11
 TabWidth: 4
-AlwaysBreakAfterDefinitionReturnType: All
+# AlwaysBreakAfterDefinitionReturnType: All
 AlignAfterOpenBracket: BlockIndent
+# PointerAlignment: Right

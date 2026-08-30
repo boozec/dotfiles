@@ -2,7 +2,7 @@ command=/usr/share/i3blocks/$BLOCK_NAME
 separator_block_width=15
 
 [weather]
-command=curl -Ss 'https://wttr.in/Catania?0&T&Q' | cut -c 16- | head -2 | xargs echo
+command=curl -Ss 'https://wttr.in/Bologna?0&T&Q' | cut -c 16- | head -2 | xargs echo
 interval=3600
 color=#A4C2F4
 

@@ -74,7 +74,8 @@ export DEBEMAIL="santo@dcariotti.me"
 
 
 # export BAT_THEME="gruvbox-light"
-export BAT_THEME="gruvbox-dark"
+# export BAT_THEME="gruvbox-dark"
+export BAT_THEME="base16"
 
 # pnpm
 export PNPM_HOME="/home/santo/.local/share/pnpm"
