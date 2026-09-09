@@ -31,13 +31,18 @@ interval=5
 label= 
 
 [battery]
-command=i3_battery.sh
-interval=10
+label=⚡ 
+command=acpi -b | awk -F', ' '{print $2}'
+interval=30
 
-[volume]
-command=pulsemixer --get-volume | cut -d " " -f 1; exit 0
-interval=1
-label= 
+[i3volume]
+label=   
+command=~/i3-volume/volume output "%v\n%v"
+interval=once
+signal=10
+color=#b8bb26
+separator_block_width=10
+markup=pango
 
 [time]
 command=date
