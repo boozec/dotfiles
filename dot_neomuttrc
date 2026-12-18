@@ -1,13 +1,13 @@
 # Folder hooks
-folder-hook '<first_email>' 'source ~/.neomutt/<first_email>'
+folder-hook 'santo.dcariotti.me' 'source ~/.neomutt/santo.dcariotti.me'
 
 # Default account
-source ~/.neomutt/<first_email>
+source ~/.neomutt/santo.dcariotti.me
 
 # Macros for switching accounts
-macro index <f2> '<sync-mailbox><enter-command>source ~/.neomutt/<first_email><enter><change-folder>!<enter>'
+macro index <f2> '<sync-mailbox><enter-command>source ~/.neomutt/santo.dcariotti.me<enter><change-folder>!<enter>'
 
-set editor = "vim"
+set editor = "nvim"
 set charset = "utf-8"
 
 set sidebar_visible
@@ -62,7 +62,9 @@ bind generic,index,pager / search
 
 ## Other Settings
 set mail_check_stats
-set sort = 'reverse-date'
+set use_threads = threads
+set sort = reverse-last-date-received
+set sort_aux = date-received
 set markers = no # Disables the `+` displayed at line wraps
 set mime_forward = yes # attachments are forwarded with mail
 set fast_reply # skip to compose when replying

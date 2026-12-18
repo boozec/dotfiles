@@ -52,6 +52,7 @@ foreground = "#f1f1f1"
 
 [font]
 size = 13.5
+# size = 8.5 # i3
 
 [font.normal]
 # family = "Gitlab Mono"
